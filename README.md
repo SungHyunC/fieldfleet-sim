@@ -2,6 +2,12 @@
 
 FieldFleet Simulator is a C++17 library for advancing a fleet of simulated land-survey drones on a local Cartesian grid. In the five-tick example, drone 0 turns in place at `(2, 0, 2)` before heading north. Drone 1 halves its eastward speed for ticks 2 and 3, recovers on tick 4, and holds `(6, 4, 2)` from its scheduled crash on tick 5.
 
+Watch the simulator advance each vehicle through climb, translation, and landing, and hold drone 1 at its recorded position after the failure.
+
+![Animated 3D replay of the seed-42 FieldFleet survey: drone 1 fails at 10 seconds, drone 0 takes over three tasks, and both survivors land at 33 seconds with nine of nine cells surveyed.](https://raw.githubusercontent.com/SungHyunC/fieldfleet-scenarios/a0c29b0e31e735e0719d9279e11bb2d7b78dfc53/docs/media/fieldfleet-seed42-replay.webp)
+
+**[Watch the full 1080p replay (MP4)](https://raw.githubusercontent.com/SungHyunC/fieldfleet-scenarios/a0c29b0e31e735e0719d9279e11bb2d7b78dfc53/docs/media/fieldfleet-seed42-replay.mp4)**
+
 ```text
  y north                   Top view of the example, z = 2 m throughout
  6 m          A5

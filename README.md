@@ -44,7 +44,7 @@ ctest -C Release --output-on-failure
 .\Release\fieldfleet_sim_example.exe
 ```
 
-CTest reports `100% tests passed, 0 tests failed out of 8`. The output below shows the coordinates in metres and the tick when each event takes effect. [Survey example](examples/survey.cpp)
+CTest reports eight passing tests. The output below shows the coordinates in metres and the tick when each event takes effect. [Survey example](examples/survey.cpp)
 
 ```text
 tick 1 (1.0 s)  drone 0 (2.0, 0.0, 2.0)  drone 1 (2.0, 4.0, 2.0)
